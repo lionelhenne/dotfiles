@@ -4,7 +4,7 @@
 // Ghostty gives the cursor as iCurrentCursor / iPreviousCursor:
 // xy = top-left corner (y grows upward, like fragCoord), zw = width, height.
 
-const float DURATION      = 0.2;  // seconds the trail takes to catch up
+const float DURATION      = 0.25;  // seconds the trail takes to catch up
 const float OPACITY       = 0.6;  // trail opacity at its densest
 const float MIN_DISTANCE  = 1.5;  // in cursor widths; shorter moves (typing) leave no trail
 const float GLOW_RADIUS   = 6.0;  // pixels the glow spreads beyond the trail's edge
