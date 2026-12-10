@@ -12,3 +12,4 @@ window-padding-x = 6
 window-padding-y = 2
 window-padding-balance = true
 window-colorspace = "display-p3"
+custom-shader = shaders/cursor_smear.glsl
